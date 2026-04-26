@@ -1,0 +1,120 @@
+/* 1. Global Reset & Modern Font */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Soft Background */
+body {
+    background-color: #eef2f5;
+    color: #333;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 3. Professional Typography */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 2.2rem;
+    letter-spacing: -0.5px;
+}
+
+/* 4. Upgraded Cards with subtle shadows and a top border */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+    margin-bottom: 30px;
+    border-top: 4px solid #3498db;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    color: #34495e;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* 5. Cleaner Form Inputs */
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fafafa;
+    transition: border-color 0.3s;
+}
+
+/* Make input glow slightly when clicked */
+input:focus {
+    border-color: #3498db;
+    outline: none;
+    background-color: white;
+}
+
+/* 6. Modern Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* 7. Elegant Contact List */
+.contact-list {
+    list-style-type: none;
+}
+
+.contact-item {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    border-left: 5px solid #2ecc71;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.contact-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.contact-details {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
